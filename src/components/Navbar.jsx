@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+
 import {
   Menu,
   X,
@@ -16,9 +18,13 @@ const navLinks = [
   { name: "Contact", href: "#contact" },
 ];
 
+const WHATSAPP_URL = "https://wa.me/27813617889";
+
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,13 +33,26 @@ const Navbar = () => {
 
     window.addEventListener("scroll", handleScroll);
 
+    handleScroll();
+
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 
+  // Close mobile menu whenever the route changes.
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location.pathname]);
+
   const closeMenu = () => {
     setIsOpen(false);
+  };
+
+  // If the visitor is on the booking page,
+  // take them back to the relevant landing page section.
+  const getSectionLink = (href) => {
+    return location.pathname === "/" ? href : `/${href}`;
   };
 
   return (
@@ -44,7 +63,11 @@ const Navbar = () => {
     >
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <a href="#home" onClick={closeMenu} className="flex items-center gap-3">
+        <a
+          href="/#home"
+          onClick={closeMenu}
+          className="flex items-center gap-3"
+        >
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0B1F33] text-white">
             <Stethoscope size={22} strokeWidth={2} />
           </div>
@@ -65,7 +88,7 @@ const Navbar = () => {
           {navLinks.map((link) => (
             <a
               key={link.name}
-              href={link.href}
+              href={getSectionLink(link.href)}
               className="relative text-sm font-medium text-slate-600 transition-colors duration-200 hover:text-[#0B1F33]"
             >
               {link.name}
@@ -76,20 +99,22 @@ const Navbar = () => {
         {/* Desktop CTA */}
         <div className="hidden items-center gap-3 lg:flex">
           <a
-            href="#contact"
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold text-[#0B1F33] transition-colors hover:bg-slate-100"
           >
             <MessageCircle size={17} />
             WhatsApp
           </a>
 
-          <a
-            href="#booking"
+          <Link
+            to="/book-appointment"
             className="flex items-center gap-2 rounded-full bg-[#0B1F33] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#123653] hover:shadow-md"
           >
             <CalendarDays size={17} />
             Book Appointment
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Menu Button */}
@@ -115,7 +140,7 @@ const Navbar = () => {
             {navLinks.map((link) => (
               <a
                 key={link.name}
-                href={link.href}
+                href={getSectionLink(link.href)}
                 onClick={closeMenu}
                 className="border-b border-slate-100 py-4 text-sm font-medium text-slate-700 transition-colors hover:text-[#0B1F33]"
               >
@@ -126,7 +151,9 @@ const Navbar = () => {
 
           <div className="mt-5 flex flex-col gap-3 sm:flex-row">
             <a
-              href="#contact"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={closeMenu}
               className="flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-200 px-5 py-3 text-sm font-semibold text-[#0B1F33] transition-colors hover:bg-slate-50"
             >
@@ -134,14 +161,14 @@ const Navbar = () => {
               WhatsApp
             </a>
 
-            <a
-              href="#booking"
+            <Link
+              to="/book-appointment"
               onClick={closeMenu}
               className="flex flex-1 items-center justify-center gap-2 rounded-full bg-[#0B1F33] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#123653]"
             >
               <CalendarDays size={17} />
               Book Appointment
-            </a>
+            </Link>
           </div>
         </div>
       </div>

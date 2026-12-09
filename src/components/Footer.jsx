@@ -36,7 +36,7 @@ const Footer = () => {
             </p>
 
             <a
-              href="#booking"
+              href="/book-appointment"
               className="mt-7 inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-[#0B1F33] transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-100"
             >
               <CalendarDays size={17} />

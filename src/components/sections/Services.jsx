@@ -181,7 +181,7 @@ const Services = () => {
             </div>
 
             <a
-              href="#booking"
+              href="/book-appointment"
               className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-[#0B1F33] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-blue-50 hover:shadow-xl"
             >
               <Stethoscope size={18} />

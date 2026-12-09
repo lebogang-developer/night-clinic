@@ -184,7 +184,7 @@ function Contact() {
                   <p className="text-xs font-medium text-blue-300">Email</p>
 
                   <p className="mt-1 break-all text-sm font-semibold text-white">
-                    info@nightclinic.co.za
+                    modimoengt007@gmail.com
                   </p>
                 </div>
               </a>

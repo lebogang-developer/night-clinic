@@ -1,5 +1,8 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+
 import Hero from "./components/sections/Hero";
 import AboutDoctor from "./components/sections/AboutDoctor";
 import Services from "./components/sections/Services";
@@ -8,23 +11,38 @@ import HowItWorks from "./components/sections/HowItWorks";
 import FAQ from "./components/sections/FAQ";
 import Contact from "./components/sections/Contact";
 
+import BookAppointment from "./pages/BookAppointment";
+
+// Existing landing page
+function HomePage() {
+  return (
+    <main>
+      <Hero />
+      <AboutDoctor />
+      <Services />
+      <WhyChooseUs />
+      <HowItWorks />
+      <FAQ />
+      <Contact />
+    </main>
+  );
+}
+
 function App() {
   return (
-    <div className="min-h-screen bg-white">
-      <Navbar />
+    <BrowserRouter>
+      <div className="min-h-screen bg-white">
+        <Navbar />
 
-      <main>
-        <Hero />
-        <AboutDoctor />
-        <Services />
-        <WhyChooseUs />
-        <HowItWorks />
-        <FAQ />
-        <Contact />
-      </main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
 
-      <Footer />
-    </div>
+          <Route path="/book-appointment" element={<BookAppointment />} />
+        </Routes>
+
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
 

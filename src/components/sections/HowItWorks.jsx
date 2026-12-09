@@ -22,14 +22,14 @@ const steps = [
     icon: CalendarCheck,
     title: "Book Your Visit",
     description:
-      "Choose a date and time that works for you and make your appointment online.",
+      "Choose a date and time that works for you and make your appointment via WhatsApp or email.",
   },
   {
     number: "03",
     icon: Bell,
     title: "Get Your Confirmation",
     description:
-      "After booking, you will receive confirmation with the details of your appointment.",
+      "After booking, you will receive confirmation with the details of your appointment within a few minutes.",
   },
   {
     number: "04",
@@ -129,7 +129,7 @@ function HowItWorks() {
               </div>
 
               <a
-                href="#booking"
+                href="/book-appointment"
                 className="group inline-flex shrink-0 items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-[#0B1F33] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-blue-50"
               >
                 Book an Appointment
@@ -170,7 +170,7 @@ function HowItWorks() {
 
                 {/* Email */}
                 <a
-                  href="mailto:YOUR_EMAIL@example.com"
+                  href="mailto:modimoengt007@gmail.com"
                   className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/10 px-4 py-3 transition-all duration-300 hover:-translate-y-1 hover:bg-white/15"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#0B1F33]">
