@@ -153,7 +153,7 @@ function Contact() {
             <div className="mt-8 space-y-4">
               {/* Phone */}
               <a
-                href="tel:YOUR_PHONE_NUMBER"
+                href="tel:+27813617889"
                 className="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-all duration-300 hover:bg-white/10"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/15 text-blue-300">
@@ -173,7 +173,7 @@ function Contact() {
 
               {/* Email */}
               <a
-                href="mailto:YOUR_EMAIL@example.com"
+                href="mailto:modimoengt077@gmail.com"
                 className="group flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-all duration-300 hover:bg-white/10"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/15 text-blue-300">
@@ -217,7 +217,7 @@ function Contact() {
               <div className="mt-4 flex gap-3">
                 {/* Facebook */}
                 <a
-                  href="YOUR_FACEBOOK_URL"
+                  href="https://www.facebook.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Night Clinic Facebook"

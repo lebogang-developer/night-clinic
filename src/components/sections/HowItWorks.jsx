@@ -22,7 +22,7 @@ const steps = [
     icon: CalendarCheck,
     title: "Book Your Visit",
     description:
-      "Choose a date and time that works for you and make your appointment via WhatsApp or email.",
+      "Choose a date and time that works for you and make your appointment via WhatsApp, email, or call the clinic.",
   },
   {
     number: "03",

@@ -146,7 +146,7 @@ const AboutDoctor = () => {
             {/* CTA */}
             <div className="mt-8">
               <a
-                href="#booking"
+                href="/book-appointment"
                 className="group inline-flex items-center gap-2 rounded-full bg-[#0B1F33] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#0B1F33]/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#123653] hover:shadow-xl"
               >
                 Book an Appointment

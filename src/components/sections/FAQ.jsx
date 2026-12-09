@@ -84,7 +84,7 @@ function FAQ() {
                 </a>
 
                 <a
-                  href="https://wa.me/YOUR_WHATSAPP_NUMBER"
+                  href="https://wa.me/27813617889"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"

@@ -67,7 +67,7 @@ const Hero = () => {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             {/* Primary CTA */}
             <a
-              href="#booking"
+              href="/book-appointment"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-bold text-[#0B1F33] shadow-xl shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-50 hover:shadow-2xl sm:px-7"
             >
               <CalendarDays size={18} />
@@ -82,7 +82,7 @@ const Hero = () => {
 
             {/* WhatsApp CTA */}
             <a
-              href="#contact"
+              href="https://wa.me/27813617889"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-white/60 hover:bg-white/10 sm:px-7"
             >
               <MessageCircle size={18} />
