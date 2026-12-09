@@ -12,6 +12,7 @@ import FAQ from "./components/sections/FAQ";
 import Contact from "./components/sections/Contact";
 
 import BookAppointment from "./pages/BookAppointment";
+import ScrollToTop from "./components/ScrollToTop";
 
 // Existing landing page
 function HomePage() {
@@ -31,6 +32,7 @@ function HomePage() {
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="min-h-screen bg-white">
         <Navbar />
 

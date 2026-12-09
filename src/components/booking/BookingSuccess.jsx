@@ -3,7 +3,7 @@ import {
   CalendarDays,
   CheckCircle2,
   Clock,
-  Mail,
+  // Mail,
   MessageCircle,
   User,
   Phone,
@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 const WHATSAPP_NUMBER = "27813617889";
-const CLINIC_EMAIL = "modimoengt007@gmail.com";
+// const CLINIC_EMAIL = "modimoengt007@gmail.com";
 
 const BookingSuccess = ({ formData, onBack }) => {
   const appointmentDate = formData.date
@@ -51,13 +51,13 @@ Thank you.
     message,
   )}`;
 
-  const emailSubject = encodeURIComponent(
-    "Appointment Request - Dr TG Modimoeng Night Clinic",
-  );
+  // const emailSubject = encodeURIComponent(
+  //   "Appointment Request - Dr TG Modimoeng Night Clinic",
+  // );
 
-  const emailBody = encodeURIComponent(message);
+  // const emailBody = encodeURIComponent(message);
 
-  const emailLink = `mailto:${CLINIC_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
+  // const emailLink = `mailto:${CLINIC_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
 
   return (
     <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -72,7 +72,7 @@ Thank you.
         </h2>
 
         <p className="mt-2 text-sm leading-6 text-slate-600">
-          Your appointment details are ready. Choose WhatsApp or email below to
+          Your appointment details are ready. Send via WhatsApp to
           send your request to the clinic.
         </p>
       </div>
@@ -138,13 +138,13 @@ Thank you.
           Send via WhatsApp
         </a>
 
-        <a
+        {/* <a
           href={emailLink}
           className="flex w-full items-center justify-center gap-3 rounded-xl border border-blue-600 bg-white px-5 py-4 font-semibold text-blue-700 transition hover:bg-blue-50"
         >
           <Mail className="h-5 w-5" />
           Send via Email
-        </a>
+        </a> */}
       </div>
 
       {/* Important notice */}
